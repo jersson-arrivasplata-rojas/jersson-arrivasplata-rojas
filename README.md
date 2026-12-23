@@ -41,18 +41,68 @@ Ingeniero de software con **10 años de experiencia (desde 2016)** en banca, tel
 | [**SWTVAP**](https://github.com/jersson-arrivasplata-rojas/SPRING-PROY-V1-SWTVAP-SRV-GATEWAY-S2401) | E-commerce para artesanos del Perú diseñado como microservicios: gateway, config server, discovery y once APIs de dominio. | Spring Cloud · Java · Angular |
 | [**AgrRisk**](https://github.com/jersson-arrivasplata-rojas/Interbank-RiesgoCrediticioAgricola-MicroArch-PruebaTecnica-V1-S2408) | Arquitectura de microservicios para monitorear el riesgo crediticio agrícola a partir de datos climáticos. | Spring Cloud · Docker |
 | [**SOLID en TypeScript**](https://github.com/jersson-arrivasplata-rojas/TYPESCRIPT-PROY-V1-SOLID-SRP-S2210) | Un repositorio por principio (SRP, OCP, LSP, ISP, DIP) con el antes y el después del diseño. | TypeScript |
-| [**SAMI Utils**](https://github.com/jersson-arrivasplata-rojas/WEBPACK-PROY-V1-SAMI-UTILS-S2205) | Utilidades en TypeScript empaquetadas con Webpack para la librería SAMI. | TypeScript · Webpack |
 
 > Casos de estudio, diagramas y guías en **[Engineering Insights](https://jerssonarrivasplata.com/blog.html)**: 81 publicaciones, incluida la fábrica de agentes de IA, la memoria de microservicios y el generador de changelogs que uso en banca.
-
-### Certificaciones recientes
-
-IBM Mainframe Developer · IBM z/OS Mainframe Practitioner · Claude 101 · Claude Code 101 · Claude Platform 101 · Innovate with Google Cloud AI  
-<sub>Todas con enlace de verificación en [jerssonarrivasplata.com](https://jerssonarrivasplata.com).</sub>
 
 ### Cómo nombro mis repositorios
 
 Desde 2022 uso la convención `FRAMEWORK-PROY-VX-NOMBRE-SYYMM` (tecnología, versión, nombre y fecha de inicio). Por ejemplo: `STENCIL-PROY-V1-SAMI-COMPONENTS-S2203` empezó en marzo de 2022. [Lineamiento completo →](https://jerssonarrivasplata.com/blog/docs-angular-nombre-de-proyectos.html)
+
+### Certificaciones
+
+<sub>Todas con enlace de verificación o constancia. Formación completa en [jerssonarrivasplata.com](https://jerssonarrivasplata.com).</sub>
+
+**Inteligencia artificial**
+
+| Certificación | Emisor | Fecha | |
+|---|---|---|---|
+| Claude Academy: Claude 101 | Anthropic | dic 2026 | [Verificar](https://academy.claude.com/verify/1f646f8f7138b91b33296dbce83616f3) |
+| Claude Academy: Claude Code 101 | Anthropic | nov 2026 | [Verificar](https://academy.claude.com/verify/eda132cd01deb89cf517563454286f55) |
+| Claude Academy: Claude Platform 101 | Anthropic | nov 2026 | [Verificar](https://academy.claude.com/verify/d878a9339845b4515c854b36077f01c0) |
+| Adopters Academy: Microsoft Copilot y agentes de IA | Banco Interbank | ago 2026 | Formación interna |
+| Innovate with Google Cloud Artificial Intelligence | Google | ene 2026 | [Verificar](https://www.skills.google/public_profiles/a1d86120-713a-4cc3-87af-bc95c3237be5/badges/21335917) |
+| Potenci@: Fundamentos de Gen AI | Banco Interbank | abr 2026 | [Constancia](https://jerssonarrivasplata.com/img/educacion/INTERBANK-FUNDAMENTOS-GEN-AI.webp) |
+
+**Mainframe IBM Z**
+
+| Certificación | Emisor | Fecha | |
+|---|---|---|---|
+| IBM Mainframe Developer · Professional Certificate | IBM | nov 2026 | [Verificar](https://www.coursera.org/account/accomplishments/professional-cert/VT9VJ8EWVTMW) |
+| IBM z/OS Mainframe Practitioner · Professional Certificate | IBM | nov 2026 | [Verificar](https://www.coursera.org/account/accomplishments/specialization/C10CC94PQ0GQ) |
+| Basic System Programming on IBM Z | IBM | nov 2026 | [Verificar](https://www.coursera.org/account/accomplishments/records/D2JIWY24ZX0G) |
+| Getting Started on Mainframe with z/OS Commands and Panels | IBM | nov 2026 | [Verificar](https://www.coursera.org/account/accomplishments/records/V0UU8U79E74O) |
+| IBM COBOL Basic Testing and Debugging | IBM | nov 2026 | [Verificar](https://www.coursera.org/account/accomplishments/records/2ZGCEJRZ6N3V) |
+| IBM COBOL Software Development Process | IBM | nov 2026 | [Verificar](https://www.coursera.org/account/accomplishments/records/Z3LARA6DIYJZ) |
+| IBM COBOL Data and File Management | IBM | oct 2026 | [Verificar](https://www.coursera.org/account/accomplishments/records/TNCF6O4VDZJ3) |
+| IBM COBOL Software Development Practices | IBM | oct 2026 | [Verificar](https://coursera.org/share/3325d6209d5ee640dc95fcb4812f7832) |
+| IBM COBOL Core | IBM | sep 2026 | [Verificar](https://www.coursera.org/account/accomplishments/records/YNBGA4Z26KLL) |
+| Introduction to Enterprise Computing | IBM | may 2026 | [Verificar](https://www.coursera.org/account/accomplishments/records/HPTYMSXA4ZQQ) |
+| IBM COBOL Basics | IBM | abr 2026 | [Verificar](https://coursera.org/share/bf4fa68b9a765d9c38f466b90800ca7c) |
+
+**APIs · Postman Academy**
+
+| Certificación | Emisor | Fecha | |
+|---|---|---|---|
+| Postman API Testing Path | Postman | feb 2025 | [Verificar](https://verify.skilljar.com/c/5x9tt8h3s8ea) |
+| Postman API Prototyping Path | Postman | feb 2025 | [Verificar](https://verify.skilljar.com/c/ecqveouq4vnp) |
+| Postman API Documentation Learning Path | Postman | feb 2025 | [Verificar](https://verify.skilljar.com/c/dmxwkig3zgkd) |
+| Postman Engineer Learning Path | Postman | feb 2025 | [Verificar](https://verify.skilljar.com/c/az4wv3v3gakd) |
+| Postman Admin Learning Path | Postman | feb 2025 | [Verificar](https://verify.skilljar.com/c/pvgy5xyhhkie) |
+| Postman API Beginner Learning Path | Postman | feb 2025 | [Verificar](https://verify.skilljar.com/c/aqh6csjk6g60) |
+
+**Banca y regulación**
+
+| Certificación | Emisor | Fecha | |
+|---|---|---|---|
+| Cursos Regulatorios 2026 | Banco Interbank | 2026 | [Constancia](https://jerssonarrivasplata.com/img/educacion/INTERBANK-CURSOS-REGULATORIOS-2026.webp) |
+| Cursos Regulatorios 2025 | Banco Interbank | 2025 | [Constancia](https://jerssonarrivasplata.com/img/educacion/INTERBANK-CURSOS-REGULATORIOS-2025.webp) |
+
+**Open source**
+
+| Logro | Emisor | Fecha | |
+|---|---|---|---|
+| Pull Shark | GitHub | ene 2022 | [Verificar](https://github.com/users/jersson-arrivasplata-rojas/achievements/pull-shark) |
+| Arctic Code Vault Contributor | GitHub | feb 2020 | [Verificar](https://github.com/users/jersson-arrivasplata-rojas/achievements/arctic-code-vault-contributor) |
 
 ---
 
