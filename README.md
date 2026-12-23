@@ -37,12 +37,37 @@ Ingeniero de software con **10 años de experiencia (desde 2016)** en banca, tel
 
 | Proyecto | Qué es | Stack |
 |---|---|---|
-| [**SAMI Components**](https://github.com/jersson-arrivasplata-rojas/STENCIL-PROY-V1-SAMI-COMPONENTS-S2203) · [demo](https://sami.jerssonarrivasplata.com/?lang=es) | Librería open source de Web Components y design system, agnóstica de framework y enfocada en accesibilidad. | StencilJS · TypeScript |
-| [**SWTVAP**](https://github.com/jersson-arrivasplata-rojas/SPRING-PROY-V1-SWTVAP-SRV-GATEWAY-S2401) | E-commerce para artesanos del Perú diseñado como microservicios: gateway, config server, discovery y once APIs de dominio. | Spring Cloud · Java · Angular |
-| [**AgrRisk**](https://github.com/jersson-arrivasplata-rojas/Interbank-RiesgoCrediticioAgricola-MicroArch-PruebaTecnica-V1-S2408) | Arquitectura de microservicios para monitorear el riesgo crediticio agrícola a partir de datos climáticos. | Spring Cloud · Docker |
+| **Agentes de IA en banca** · [caso de estudio](https://jerssonarrivasplata.com/blog/fabrica-de-agentes-en-banca.html) | Fábrica de agentes, memoria de microservicios y changelogs automáticos que diseñé y uso en mi trabajo. El código es interno; el caso explica el diseño. | Spec-Driven Development · Skills · GitHub Copilot |
+| [**SAMI Components**](https://github.com/jersson-arrivasplata-rojas/STENCIL-PROY-V1-SAMI-COMPONENTS-S2203) · [demo](https://sami.jerssonarrivasplata.com/?lang=es) · [npm](https://www.npmjs.com/package/@jersson-arrivasplata-rojas/sami) | Más de 200 Web Components accesibles en español, inglés y portugués, con design system por tokens y SAMI Skills para agentes de IA. | StencilJS · TypeScript |
+| **jerssonarrivasplata.com** · [sitio](https://jerssonarrivasplata.com) · [experimento](https://jerssonarrivasplata.com/blog/experimento-portafolio-con-agente-y-skills.html) | Mi portafolio, construido con un agente de IA, una skill propia y mi marca como especificación. | IA aplicada · HTML · CSS |
+| [**SWTVAP**](https://github.com/jersson-arrivasplata-rojas/SPRING-PROY-V1-SWTVAP-SRV-GATEWAY-S2401) · [caso](https://jerssonarrivasplata.com/blog/swtvap-microservicios-spring-cloud.html) | E-commerce para artesanos del Perú diseñado como microservicios: gateway, config server, discovery y once APIs de dominio. | Spring Cloud · Java · Angular |
+| [**AgrRisk**](https://github.com/jersson-arrivasplata-rojas/Interbank-RiesgoCrediticioAgricola-MicroArch-PruebaTecnica-V1-S2408) · [caso](https://jerssonarrivasplata.com/blog/agrrisk-riesgo-crediticio-agricola-clima.html) | Arquitectura de microservicios para monitorear el riesgo crediticio agrícola a partir de datos climáticos. | Spring Cloud · Docker |
 | [**SOLID en TypeScript**](https://github.com/jersson-arrivasplata-rojas/TYPESCRIPT-PROY-V1-SOLID-SRP-S2210) | Un repositorio por principio (SRP, OCP, LSP, ISP, DIP) con el antes y el después del diseño. | TypeScript |
 
 > Casos de estudio, diagramas y guías en **[Engineering Insights](https://jerssonarrivasplata.com/blog.html)**: 81 publicaciones, incluida la fábrica de agentes de IA, la memoria de microservicios y el generador de changelogs que uso en banca.
+
+### Formación académica
+
+| Estudio | Institución | Periodo | |
+|---|---|---|---|
+| Ingeniero de Software (título profesional) | Universidad Tecnológica del Perú (UTP) | 2024 | |
+| Bachiller en Ingeniería de Software | Universidad Tecnológica del Perú (UTP) | 2015 – 2021 | [Constancia](https://jerssonarrivasplata.com/img/educacion/BACHILLER-INGENIERIA-SOFTWARE.webp) |
+| Miembro colegiado · CIP N.º 361150 | Colegio de Ingenieros del Perú | Vigente | |
+| Diplomado en Marketing Digital Estratégico | Cámara de Comercio de Lima (CCL) | 2017 | [Constancia](https://jerssonarrivasplata.com/img/educacion/CCL-MARKETING-DIGITAL-ESTRATEGICO-DIPLOMADO.webp) |
+
+### Idiomas
+
+- **Español:** nativo
+- **Inglés:** estudios de inglés como lengua extranjera, fase básica, en el Británico (2014 – 2015) · [Constancia](https://jerssonarrivasplata.com/img/educacion/CONSTANCIA-DE-ESTUDIOS-DE-INGLES-BASICO-BRITANICO.webp)
+
+### Eventos, comunidad y reconocimientos
+
+- **JConf Perú 2026** · PeruJUG
+- **F13 Code Summit 2025**, en representación del Banco Interbank
+- **Google Developer Program** y **Google Cloud Innovators** (2025) · [g.dev](https://g.dev/jerssonarrivasplata)
+- **Hackathon UTP – El Comercio** (2021) · [Constancia](https://jerssonarrivasplata.com/img/educacion/HACKATON-UTP-COMERCIO-2021.webp)
+- **DevDays Latam 2016** · Microsoft · [Constancia](https://jerssonarrivasplata.com/img/educacion/CONSTANCIA-ASISTENCIA-DEVDAYS-MICROSOFT-2016.webp)
+- **Diploma de honor**, concurso de proyectos con *Easy Ventas* · Universidad Ricardo Palma (2015) · [Constancia](https://jerssonarrivasplata.com/img/educacion/DIPLOMA-DE-HONOR-URP.webp)
 
 ### Cómo nombro mis repositorios
 
