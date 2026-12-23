@@ -52,6 +52,17 @@ Desde 2022 uso la convención `FRAMEWORK-PROY-VX-NOMBRE-SYYMM` (tecnología, ver
 
 <sub>Todas con enlace de verificación o constancia. Formación completa en [jerssonarrivasplata.com](https://jerssonarrivasplata.com).</sub>
 
+**Nube**
+
+| Certificación | Emisor | Fecha | |
+|---|---|---|---|
+| Innovate with Google Cloud Artificial Intelligence | Google Cloud | ene 2026 | [Verificar](https://www.skills.google/public_profiles/a1d86120-713a-4cc3-87af-bc95c3237be5/badges/21335917) |
+| Google Cloud Innovators | Google Developers | 2025 | [Perfil](https://g.dev/jerssonarrivasplata) |
+| Exploring Data Transformation with Google Cloud | Google Cloud | jul 2025 | [Verificar](https://www.skills.google/public_profiles/a1d86120-713a-4cc3-87af-bc95c3237be5/badges/17114696) |
+| Digital Transformation with Google Cloud | Google Cloud | jun 2025 | [Verificar](https://www.skills.google/public_profiles/a1d86120-713a-4cc3-87af-bc95c3237be5/badges/16389358) |
+| Microsoft Azure Data Fundamentals (DP-900) | Microsoft · Ka Solution | 2023 | [Constancia](https://jerssonarrivasplata.com/img/educacion/MICROSOFT-AZURE-DATA-FUNDAMENTALS-DP-900.webp) |
+| Cloud Computing | EOI · Google Actívate | 2015 | [Constancia](https://jerssonarrivasplata.com/img/educacion/CURSO-DE-CLOUD-COMPUTING.webp) |
+
 **Inteligencia artificial**
 
 | Certificación | Emisor | Fecha | |
@@ -60,13 +71,16 @@ Desde 2022 uso la convención `FRAMEWORK-PROY-VX-NOMBRE-SYYMM` (tecnología, ver
 | Claude Academy: Claude Code 101 | Anthropic | nov 2026 | [Verificar](https://academy.claude.com/verify/eda132cd01deb89cf517563454286f55) |
 | Claude Academy: Claude Platform 101 | Anthropic | nov 2026 | [Verificar](https://academy.claude.com/verify/d878a9339845b4515c854b36077f01c0) |
 | Adopters Academy: Microsoft Copilot y agentes de IA | Banco Interbank | ago 2026 | Formación interna |
-| Innovate with Google Cloud Artificial Intelligence | Google | ene 2026 | [Verificar](https://www.skills.google/public_profiles/a1d86120-713a-4cc3-87af-bc95c3237be5/badges/21335917) |
 | Potenci@: Fundamentos de Gen AI | Banco Interbank | abr 2026 | [Constancia](https://jerssonarrivasplata.com/img/educacion/INTERBANK-FUNDAMENTOS-GEN-AI.webp) |
+| PROMPT para ChatGPT: nivel intermedio | Academia Stefanini | 2023 | [Constancia](https://jerssonarrivasplata.com/img/educacion/STEFANINI-PROMPT-CHATGPT-INTERMEDIO.webp) |
+| PROMPT para ChatGPT: nivel básico | Academia Stefanini | 2023 | [Constancia](https://jerssonarrivasplata.com/img/educacion/STEFANINI-PROMPT-CHATGPT-BASICO.webp) |
+| Programa de Investigación en Ingeniería Biomédica (PIIB 2022), inteligencia artificial | IEEE EMBS · UTP | 2022 | [Constancia](https://jerssonarrivasplata.com/img/educacion/PIIB-2022-IEEE-UTP.webp) |
 
 **Mainframe IBM Z**
 
 | Certificación | Emisor | Fecha | |
 |---|---|---|---|
+| How to Modernize Applications with IBM CICS | IBM | dic 2026 | [Verificar](https://www.coursera.org/account/accomplishments/records/W35RSZP9CA7F) |
 | IBM Mainframe Developer · Professional Certificate | IBM | nov 2026 | [Verificar](https://www.coursera.org/account/accomplishments/professional-cert/VT9VJ8EWVTMW) |
 | IBM z/OS Mainframe Practitioner · Professional Certificate | IBM | nov 2026 | [Verificar](https://www.coursera.org/account/accomplishments/specialization/C10CC94PQ0GQ) |
 | Basic System Programming on IBM Z | IBM | nov 2026 | [Verificar](https://www.coursera.org/account/accomplishments/records/D2JIWY24ZX0G) |
