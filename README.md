@@ -1,3 +1,5 @@
+[![Jersson G. Arrivasplata Rojas — Software Engineer & Technical Leader](./github-banner.webp)](https://jerssonarrivasplata.com)
+
 <h1 align="center">Jersson G. Arrivasplata Rojas</h1>
 
 <p align="center">
